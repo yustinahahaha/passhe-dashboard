@@ -8,8 +8,7 @@ ED_PASSHE/
 *.xlsx
 *.parquet
 
-# Deploy data
-deploy/data/
+# Keep deploy/data/ (small parquet files needed for hosting)
 
 # Exported HTML (large)
 *.html
