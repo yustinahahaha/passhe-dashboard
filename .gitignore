@@ -6,7 +6,8 @@
 ED_PASSHE/
 *.csv
 *.xlsx
-*.parquet
+# Allow parquet in deploy/data
+!deploy/data/*.parquet
 
 # Keep deploy/data/ (small parquet files needed for hosting)
 
