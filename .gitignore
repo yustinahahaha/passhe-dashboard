@@ -1,0 +1,37 @@
+# Secrets & Environment
+.env
+.env.*
+
+# Large data files
+ED_PASSHE/
+*.csv
+*.xlsx
+*.parquet
+
+# Deploy data
+deploy/data/
+
+# Exported HTML (large)
+*.html
+
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.venv/
+venv/
+
+# IDE
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Design assets
+Wireframes/
+Styles/
+
+# Claude project files
+.claude/
